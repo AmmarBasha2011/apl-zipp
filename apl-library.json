@@ -1,0 +1,20 @@
+{
+  "name": "zipp",
+  "package": "zipp",
+  "version": "1.0.0",
+  "title": "مكتبة zipp — مسارات ملفات ZIP للغة APL",
+  "description": "مسارات ملفات ZIP. كلمات عربية للغة APL تلف حزمة zipp.",
+  "entry": "zipp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "zipp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "zipp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-zipp"
+}
